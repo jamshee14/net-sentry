@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://www.google.com",
+    "status": "UP",
+    "code": 200,
+    "latency": 1.146022
+  },
+  {
+    "url": "https://www.github.com",
+    "status": "UP",
+    "code": 200,
+    "latency": 0.779991
+  },
+  {
+    "url": "https://this-site-does-not-exist.com",
+    "status": "down",
+    "code": 200,
+    "latency": 0
+  }
+]
